@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Культовые книги</title>
+</head>
+<body>
+    <h1>Культовые книги</h1>
+    
+    <table border="0" cellpadding="10">
+        <tr>
+            <td bgcolor="#f0f0f0" align="center" onclick="showSlide(0)" style="cursor:pointer">
+                <b>A</b><br>1984
+            </td>
+            <td bgcolor="#f0f0f0" align="center" onclick="showSlide(1)" style="cursor:pointer">
+                <b>B</b><br>Мастер и Маргарита
+            </td>
+            <td bgcolor="#f0f0f0" align="center" onclick="showSlide(2)" style="cursor:pointer">
+                <b>C</b><br>Убить пересмешника
+            </td>
+            <td bgcolor="#f0f0f0" align="center" onclick="showSlide(3)" style="cursor:pointer">
+                <b>D</b><br>Властелин колец
+            </td>
+            <td bgcolor="#f0f0f0" align="center" onclick="showSlide(4)" style="cursor:pointer">
+                <b>E</b><br>Преступление и наказание
+            </td>
+        </tr>
+    </table>
+    
+    <br>
+    
+    <div id="contentContainer" style="overflow:hidden; width:100%">
+        <div id="contentWrapper" style="width:500%; transition: transform 0.3s ease">
+            
+            <div style="width:20%; float:left">
+                <h2>1984</h2>
+                <p><b>Автор:</b> Джордж Оруэлл</p>
+                <p><b>Год:</b> 1949</p>
+                <img src="images/1984.webp" alt="1984" width="200" onerror="this.style.display='none'">
+                <p>Роман-антиутопия о тоталитарном обществе, где власть контролирует мысли людей.</p>
+            </div>
+            
+            <div style="width:20%; float:left">
+                <h2>Мастер и Маргарита</h2>
+                <p><b>Автор:</b> Михаил Булгаков</p>
+                <p><b>Год:</b> 1967</p>
+                <img src="images/master.webp" alt="Мастер и Маргарита" width="200" onerror="this.style.display='none'">
+                <p>Сатира на советскую действительность и история любви Мастера и Маргариты.</p>
+            </div>
+            
+            <div style="width:20%; float:left">
+                <h2>Убить пересмешника</h2>
+                <p><b>Автор:</b> Харпер Ли</p>
+                <p><b>Год:</b> 1960</p>
+                <img src="images/mockingbird.webp" alt="Убить пересмешника" width="200" onerror="this.style.display='none'">
+                <p>Роман о расовой несправедливости и морали в американском Юге.</p>
+            </div>
+            
+            <div style="width:20%; float:left">
+                <h2>Властелин колец</h2>
+                <p><b>Автор:</b> Дж. Р. Р. Толкин</p>
+                <p><b>Год:</b> 1954-1955</p>
+                <img src="images/lotr.webp" alt="Властелин колец" width="200" onerror="this.style.display='none'">
+                <p>Эпическая сага о Кольце Всевластья и его Хранителе Фродо Бэггинсе.</p>
+            </div>
+            
+            <div style="width:20%; float:left">
+                <h2>Преступление и наказание</h2>
+                <p><b>Автор:</b> Фёдор Достоевский</p>
+                <p><b>Год:</b> 1866</p>
+                <img src="images/crime.webp" alt="Преступление и наказание" width="200" onerror="this.style.display='none'">
+                <p>Психологический роман о студенте Раскольникове и его теории.</p>
+            </div>
+            
+        </div>
+    </div>
+    
+    <script>
+        function showSlide(index) {
+            const wrapper = document.getElementById('contentWrapper');
+            wrapper.style.transform = 'translateX(-' + (index * 20) + '%)';
+        }
+    </script>
+</body>
+</html>
